@@ -1,11 +1,17 @@
 /* ==================================================================
    SOLUTION DEMONSTRATIONS MODULE
    ------------------------------------------------------------------
-   Five proposed-solution demonstrations, reconstructed faithfully
-   from the original presentations (content, structure, fictional
-   sample data and disclaimers preserved). Organized into four
-   disciplines, each with a full detail page and a working in-browser
-   slide deck.
+   Five interactive solution demonstrations reconstructing real
+   workflows, frameworks and solutions from the original
+   presentations, organized into four disciplines alongside the
+   three real case studies of the engagement record.
+
+   Framing policy:
+   • Section I presents real case studies — actual professional work.
+   • The five demonstrations are interactive experiences of real,
+     designed workflows — not fiction and not client engagements.
+   • Illustrative company names, sample records and figures are
+     disclosed locally, only where they appear.
 
    Integration: extends the existing hash router (#/demos, #/demos/<slug>),
    injects a Demonstrations nav entry and a home-page band. config.js,
@@ -97,8 +103,8 @@
   /* the four disciplines                                              */
   /* ---------------------------------------------------------------- */
   var TRACKS = [
-    { id: "strategy", num: "I", label: "Business Strategy &amp; Organizational Operations",
-      blurb: "Documented engagement work — financial operations rebuilt as a system, commercial growth strategy, and enterprise talent transformation. These live in the case studies.",
+    { id: "strategy", num: "I", label: "Business Strategy &amp; Organizational Operations", real: true,
+      blurb: "Three real case studies representing actual professional work — financial operations rebuilt as a system, commercial growth strategy, and enterprise talent transformation. Open the full case studies below.",
       xref: [
         { label: "Case Study 01 — Financial operations", href: "#/work/financial-operations" },
         { label: "Case Study 02 — Commercial growth", href: "#/work/product-innovation" },
@@ -112,7 +118,7 @@
       blurb: "Intelligence on both sides of the hiring market — a career transition run as a pipeline, and a critical senior hire run on evidence." }
   ];
 
-  var DEMO_NOTE = "Proposed solution demonstration built on fictional sample data — not a client engagement, not a deployed system, and no measured performance results are claimed.";
+  var DEMO_NOTE = "Interactive demonstration of a real, designed workflow. Company names, sample records and figures used to illustrate it are disclosed where they appear. Not a client engagement record, not a deployed system, and no measured performance results are claimed.";
 
   /* ---------------------------------------------------------------- */
   /* demonstration 01 — career intelligence                            */
@@ -160,7 +166,7 @@
         panel("Research brief", '<p><b>Maya Chen</b> — VP of Talent, Northwind Group</p>' + ul(["Series D announced — scaling the people function", "Speaks publicly on talent-ops maturity", "Suggested angle: transformation over process"])) +
         panel("Outreach draft", '<p><b>To:</b> M. Chen — VP of Talent<br><b>Subject:</b> Director, Talent Strategy — Northwind</p><p>\u201cHi Maya — I read Northwind\u2019s Series D announcement and the plan to scale the people function. The Director, Talent Strategy role sits squarely in my lane: I\u2019ve led comparable talent-ops redesign at scale. Would a short conversation on your first-year priorities be useful?\u201d</p>' + fit("Awaiting your review — not sent", "stretch")) +
         '</div>', 'grid-template-columns:1.5fr 1fr') +
-      note("Fit scores and classifications are fictional sample values. All companies, people, contacts, scores and drafts are fictional sample data.");
+      note("Companies, people, contacts, scores and drafts shown here are illustrative sample data used to demonstrate the workflow.");
     var VAL = [
       { h: "Better career decisions", pts: ["Every opportunity evaluated against experience, direction, compensation and requirements", "Strong, competitive and stretch matches clearly separated", "Employer research and business context ready at decision time", "Shortlist reflects priorities, not platform noise"] },
       { h: "Less manual research", pts: ["Discovery, screening and evaluation consolidated into one pipeline", "Research and matching run continuously as opportunities arrive", "Applications and outreach tailored, not written from scratch", "Follow-ups and responses surfaced on one tracking board"] },
@@ -175,7 +181,7 @@
       deckSub: "A proposed system that continuously turns career objectives and professional experience into an organized, prioritized opportunity pipeline — from discovery and evaluation to employer research, tailored applications and relationship-oriented outreach.",
       coverKicker: "Proposed solution · Capability demonstration",
       coverExtra: chips(["A prioritized pipeline, not a flood of listings", "Strong, competitive and stretch — fit made explicit", "Tailored positioning for every opportunity", "Applications, follow-ups and responses in one place"]),
-      coverFoot: "Proposed solution demonstration using fictional sample data · Not a deployed system · No guaranteed employment results",
+      coverFoot: "Proposed solution demonstration · illustrative sample data · Not a deployed system · No guaranteed employment results",
       scenarioLede: "A senior professional managing a complex career transition needs more than a job search. Opportunities are scattered across platforms, and determining which roles are worth pursuing requires extensive research, evaluation, employer intelligence, application preparation and relationship development.",
       scenarioBody: "The scenario: a senior professional managing a career transition — pursuing leadership opportunities across Talent Strategy, Recruiting Operations, Business Operations and Business Transformation. Finding openings is easy; judging them is the work.",
       challengeTitle: "Finding openings is easy — judging them is the work",
@@ -245,16 +251,16 @@
     };
     var outputsHtml =
       cols('<div class="dk-cards">' +
-        cand("SO", "Sarah Okonkwo", "Regional Operations Director · Fernwood Retail Group (fictional)", "STRONG MATCH", "strong",
+        cand("SO", "Sarah Okonkwo", "Regional Operations Director · Fernwood Retail Group (illustrative sample)", "STRONG MATCH", "strong",
           "9 yrs multi-site leadership — ran a 6-warehouse network, owned a $40M operating budget, scaled headcount 120\u2192300 through peak growth",
           "led a WMS rollout, but no full ERP migration", "advance — hiring-manager intro") +
-        cand("DR", "Daniel Reyes", "Senior Operations Manager · Loopcart Fulfillment (fictional)", "PARTIAL MATCH", "competitive",
+        cand("DR", "Daniel Reyes", "Senior Operations Manager · Loopcart Fulfillment (illustrative sample)", "PARTIAL MATCH", "competitive",
           "deep 3PL operations background; P&amp;L ownership for two fulfillment sites; strong vendor and labor management record",
           "span limited to 2 sites; lighter scale-up exposure", "hold — probe multi-site span in screen") +
-        cand("MT", "Mei-Ling Tran", "Operations Excellence Lead · Brightline Health (fictional)", "PARTIAL MATCH", "competitive",
+        cand("MT", "Mei-Ling Tran", "Operations Excellence Lead · Brightline Health (illustrative sample)", "PARTIAL MATCH", "competitive",
           "process redesign expert; led a WMS implementation across 4 sites; trained 200+ operations staff",
           "led through influence, no direct P&amp;L ownership", "keep warm — fit for adjacent ops-excellence role") +
-        cand("JW", "Jonas Weber", "Plant Manager · Halvorsen Foods (fictional)", "WEAKER MATCH", "stretch",
+        cand("JW", "Jonas Weber", "Plant Manager · Halvorsen Foods (illustrative sample)", "WEAKER MATCH", "stretch",
           "reliable single-site plant leadership with a strong team culture and safety record",
           "no multi-site network experience; different industry context", "decline politely — keep on file for plant roles") +
         '</div>' +
@@ -264,7 +270,7 @@
         ]) + '<p style="margin-top:10px"><b>Shortlisted:</b> Sarah Okonkwo · Mei-Ling Tran<br><b>Outreach drafted:</b> Sarah Okonkwo<br><b>In review:</b> Daniel Reyes<br><b>On file:</b> Jonas Weber</p>') +
         panel("Recommended follow-ups", ul(["Sarah Okonkwo — hiring-manager intro to schedule", "Daniel Reyes — screen call to probe multi-site span"])) +
         '</div>', 'grid-template-columns:1.6fr 1fr') +
-      note("Verdicts are the system\u2019s evidence-based assessment, prepared for recruiter review — not a hiring decision. All candidates, companies and pipeline data are fictional.");
+      note("Verdicts are the system\u2019s evidence-based assessment, prepared for recruiter review — not a hiring decision. Candidates, companies and pipeline data shown here are illustrative sample data.");
     var VAL = [
       { h: "Less repetitive review", pts: ["Profiles arrive organized, extracted and comparable — no resume-by-resume triage"] },
       { h: "Consistent evaluation", pts: ["Every candidate measured against the same approved criteria, with evidence on display"] },
@@ -279,28 +285,28 @@
       deckTitle: 'AI-Powered <span class="hl">Recruitment Intelligence</span> &amp; Talent Acquisition System',
       deckSub: "How a growing company moves from an urgent job requirement to an evidence-based shortlist — with recruiters and hiring managers making every consequential call.",
       coverBrand: "TalentIQ Advisory",
-      coverKicker: "Proposed solution · Illustrative demonstration",
+      coverKicker: "Proposed solution · Capability demonstration",
       coverExtra: cols(
         panel("The Scenario", '<p>A critical senior operations hire at a fast-growing company</p>') +
         panel("The System", '<p>Requirement analysis, evidence-based qualification, prepared outreach</p>') +
         panel("The Focus", '<p>More time with qualified candidates, less time on the pile</p>')),
-      coverFoot: "Proposed solution demonstration — not a deployed system. Company, role and candidate data are fictional. The system organizes, extracts, compares and prepares — recruiters and hiring managers retain responsibility for hiring decisions.",
+      coverFoot: "Proposed solution demonstration — not a deployed system. Company, role and candidate data are illustrative samples. The system organizes, extracts, compares and prepares — recruiters and hiring managers retain responsibility for hiring decisions.",
       scenarioLede: "A growing company needs to hire a critical senior operations leader. Recruiters face a large volume of candidate profiles and spend substantial time reviewing resumes, comparing qualifications, researching candidates, and organizing follow-ups.",
-      scenarioBody: "Fictional scenario: Northgate Logistics, a fast-growing company, needs a Senior Director of Operations. Applications and candidate profiles pour in from every sourcing channel — faster than the team can read them.",
+      scenarioBody: "Illustrative scenario: Northgate Logistics, a fast-growing company, needs a Senior Director of Operations. Applications and candidate profiles pour in from every sourcing channel — faster than the team can read them.",
       challengeTitle: "Plenty of applicants — too little time to find the right one",
       challengeHtml: challengeHtml,
       solutionLede: "An AI-powered recruitment intelligence system that analyzes role requirements, organizes candidate information, extracts relevant qualifications, evaluates candidates against evidence-based criteria, identifies strengths and gaps, prioritizes candidates for review, and prepares outreach and follow-up materials.",
       humanTitle: "Where people stay in charge",
       human: ["Approve the evaluation criteria — the yardstick every candidate is measured against", "Review the evidence &amp; shortlist — recruiters and hiring managers choose who advances", "Sign off on every outreach — nothing is sent without a person approving it", "Own the hiring decision — the system never rejects or hires; people do"],
       workflowTitle: "From job requirement to evidence-based shortlist",
-      workflowSub: "Nine steps across three phases — applied to the fictional Northgate hire: routine organization, extraction, comparison and preparation are automated; every consequential call stays with the recruiting team.",
+      workflowSub: "Nine steps across three phases — applied to the illustrative Northgate hire: routine organization, extraction, comparison and preparation are automated; every consequential call stays with the recruiting team.",
       phases: PH,
       flowHtml: flow(PH),
       outputsTitle: "Four candidates, one role — the evidence that separates them",
       outputsHtml: outputsHtml,
       valueTitle: "Less time on the pile, more time with the right people",
       valueGroups: VAL,
-      valueQuote: { text: "The system organizes, extracts, compares and prepares — recruiters decide who advances.", note: "Fictional company, role, candidates and data; representative capabilities only. Recruiters and hiring managers retain responsibility for all consequential candidate decisions." },
+      valueQuote: { text: "The system organizes, extracts, compares and prepares — recruiters decide who advances.", note: "Illustrative company, role, candidates and data; representative capabilities only. Recruiters and hiring managers retain responsibility for all consequential candidate decisions." },
       archTitle: "How a job requirement becomes an evidence-based shortlist",
       archHtml: layers([
         { h: "Ingestion", items: ["The job description and candidate profiles from every sourcing channel, imported in one place"] },
@@ -370,7 +376,7 @@
           "Weekly operations summary due Friday 17:00 — draft auto-prepared"
         ])) +
         '</div>', 'grid-template-columns:1.5fr 1fr') +
-      note("Illustrative dashboard — fictional company data for demonstration only; no live system.");
+      note("Illustrative dashboard — sample data used to demonstrate the workflow; no live system.");
     var VAL = [
       { h: "Faster request turnaround", pts: ["Automated intake and routing removes waiting time between steps in the workflow"] },
       { h: "Reduced manual re-keying", pts: ["Extraction and system updates cut duplicated data entry across tools"] },
@@ -388,7 +394,7 @@
       coverExtra: '<p class="dk-note" style="border:none;padding:0;margin:0 0 8px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em">At a glance</p>' +
         chips(["Unified Intake — Requests &amp; documents", "Automated Workflows — Tasks &amp; follow-ups", "Exception Management — Issues &amp; approvals", "Operational Visibility — Status &amp; reporting"]) +
         panel("System overview", ul(["Receives requests &amp; documents", "Extracts, classifies &amp; assigns work", "Monitors, reports &amp; escalates exceptions"])),
-      coverFoot: "Illustrative workflow demonstration · fictional data · no live integrations",
+      coverFoot: "Illustrative workflow demonstration · sample data · no live integrations",
       scenarioLede: "A growing multi-location professional services company struggles with operational requests arriving through different channels. Employees spend time forwarding requests, entering information, chasing updates, tracking deadlines, and coordinating routine work.",
       scenarioBody: "Manual coordination across requests, documents, systems and reporting slows the business down — the qualified work waits in inboxes while the team coordinates the queue around it.",
       challengeTitle: "Where operational time is lost today",
@@ -413,7 +419,7 @@
         { h: "L4 · Visibility", items: ["Operations dashboard", "Deadline monitoring", "Reports &amp; summaries", "Executive alerts"] },
         { h: "Human-in-the-loop", items: ["Approval queue", "Policy override", "Escalation review — people approve high-impact actions"] }
       ]),
-      note: DEMO_NOTE + " This is an illustrative workflow demonstration using fictional business data. It does not represent live integrations, deployed systems, or measured performance results."
+      note: DEMO_NOTE + " This is an illustrative workflow demonstration. It does not represent live integrations, deployed systems, or measured performance results."
     };
   }
 
@@ -448,7 +454,7 @@
           ['<b>Elm &amp; Ferry Florist</b>', 'Brooklyn, NY', 'Unresolved', 'Unclear', 'Two listings name different owners', conf("Low", "low"), 'Resolve conflicting evidence first'],
           ['<b>Birchbell Laundry</b>', 'Queens, NY', 'Unknown', 'Unknown', 'Directory lists only a manager', conf("Unrated", "unrated"), 'Continue owner research']
         ])) +
-      note("No ownership evidence means unrated. High confidence still requires human review before using a name. All businesses, people, addresses, numbers and source descriptions are fictional.");
+      note("No ownership evidence means unrated. High confidence still requires human review before using a name. Businesses, people, addresses, numbers and source descriptions shown here are illustrative sample data.");
     var VAL = [
       { h: "Intended business value", pts: ["Less repetitive research — the ownership record is built once and reused", "Better owner visibility — evidence, role and confidence in one place", "Fewer wrong-person calls — the team knows who to ask for before dialing", "More relevant conversations — outreach prepared around the actual decision-maker"] }
     ];
@@ -521,7 +527,7 @@
           { t: "News articles", d: "Multiple search results and scattered reporting" },
           { t: "Job listings", d: "Open positions without an obvious business context" }
         ])), 'grid-template-columns:1.3fr 1fr') +
-      quote("\u201cI can spend hours researching and still not know who to call or why.\u201d", "Daniel, business development lead (fictional)");
+      quote("\u201cI can spend hours researching and still not know who to call or why.\u201d", "Daniel, business development lead (illustrative scenario)");
     var signalsHtml = cards([
       { t: "A company enters a new market", html: '<p>Expansion may create new rollout and coordination challenges.</p><p style="color:var(--blue);font-weight:600;margin-top:6px">Explore rollout coordination \u2192</p>' },
       { t: "A company hires operations leaders", html: '<p>Leadership hires may signal a changing operating model.</p><p style="color:var(--blue);font-weight:600;margin-top:6px">Explore changes in operations \u2192</p>' },
@@ -532,7 +538,7 @@
       { t: "Asterline Logistics", sub: "Logistics services", html: '<span class="lab">Observed development</span><p>Announced two new regional distribution sites.</p><span class="lab">Date and supporting source</span><p>Dec 2, 2026 — Company announcement: regional expansion</p><span class="lab">Possible business implication</span><p>Rollout planning or operating process design may be relevant.</p><div class="angle"><b>Conversation angle</b><br>\u201cHow are you coordinating the rollout across the new locations?\u201d</div>' + fit("Review for outreach", "strong") },
       { t: "Emberwell Technologies", sub: "B2B software", html: '<span class="lab">Observed development</span><p>New funding and two operations director openings.</p><span class="lab">Date and supporting source</span><p>Dec 3, 2026: funding announcement<br>Dec 10, 2026: company careers page</p><span class="lab">Possible business implication</span><p>Funding and hiring may signal new operating priorities as the firm scales.</p><div class="angle"><b>Conversation angle</b><br>\u201cWhere do you expect the biggest operational changes as you grow?\u201d</div>' + fit("Review for outreach", "strong") },
       { t: "Valecrest Manufacturing", sub: "Manufacturing", mut: true, html: '<span class="lab">Observed development</span><p>No meaningful developments in the recent review.</p><span class="lab">Date and supporting source</span><p>90 days ending Dec 15, 2026 — Website, news and careers review</p><span class="lab">Possible business implication</span><p>No timely reason to infer an operational need within this review window.</p><div class="angle" style="background:var(--ivory-2);color:var(--body)"><b>Conversation angle</b><br>No tailored angle yet. Revisit if a relevant development appears.</div>' + fit("Monitor", "stretch") }
-    ]) + note("Illustrative reports. All names, events, dates and sources are fictional.");
+    ]) + note("Illustrative reports. Names, events, dates and sources shown here are illustrative sample data.");
     var VAL = [
       { h: "Northstar\u2019s suggested priorities", pts: ["Review first — Asterline Logistics: discuss how the regional rollout is being managed", "Review next — Emberwell Technologies: explore operational changes linked to growth", "Monitor — Valecrest Manufacturing: wait for a relevant development before tailored outreach"] },
       { h: "Intended business value", pts: ["Less manual research", "Better prospect prioritization", "More relevant conversations", "More informed decisions"] }
@@ -545,10 +551,10 @@
       deckTitle: 'Northstar Wants to Grow. <span class="hl">But Where Are the Next Clients Coming From?</span>',
       deckSub: "Most new clients come through referrals. Leadership wants a more consistent pipeline and a proactive approach to finding new clients.",
       coverBrand: "Northstar Consulting",
-      coverKicker: "Fictional case study",
+      coverKicker: "Illustrative case study",
       coverExtra: '<div class="dk-stat" style="display:inline-block;padding:14px 18px"><span class="v">40</span><span class="l">person professional services firm</span></div>' +
         quote("Who should we approach next, and why?"),
-      coverFoot: "Fictional case study",
+      coverFoot: "Illustrative case study — companies, people and data shown are illustrative sample records",
       scenarioLede: "A professional services firm has an existing list of target companies but limited insight into what is happening inside those organizations. Its business development team needs to identify relevant developments before deciding which accounts deserve attention.",
       scenarioBody: "The team has 200 prospects and very little insight. The list identifies potential clients, but research still happens one company at a time.",
       challengeTitle: "The team has 200 prospects. But very little insight",
@@ -557,9 +563,9 @@
       signalsHtml: signalsHtml,
       solutionLede: "An account intelligence workflow that researches target companies, discovers relevant business developments and signals, collects evidence and sources, enriches account records, evaluates possible business implications, and produces actionable account briefs with suggested conversation angles.",
       humanTitle: "How the workflow operates",
-      human: ["Prospect list — 200 target companies feed the review", "Research sources — company websites, news articles and job listings, watched for expansion, hiring, funding or restructuring", "Evidence record — each observed development is dated, sourced and recorded", "Account brief — dated evidence linked to a possible implication and a conversation angle; Northstar reviews the evidence before deciding whether to approach"],
+      human: ["Prospect list — 200 target companies feed the review", "Research sources — company websites, news articles and job listings, watched for expansion, hiring, funding or restructuring", "Evidence record — each observed development is dated, sourced and recorded", "Account brief — dated evidence linked to a possible implication and a conversation angle; the team reviews the evidence before deciding whether to approach"],
       workflowTitle: "Turning company developments into useful business intelligence",
-      workflowSub: "Follow one illustrative account from the prospect list to a brief Northstar can review. Clay supports company research and evidence collection.",
+      workflowSub: "Follow one illustrative account from the prospect list to a reviewable brief. Clay supports company research and evidence collection.",
       phases: [
         { n: "01", label: "Prospect list", note: "200 target companies", steps: [
           { n: "01", t: "Target accounts", d: "Asterline Logistics · Emberwell Technologies · Valecrest Manufacturing + 197 other accounts" }
@@ -576,7 +582,7 @@
           { n: "06", t: "Implication &amp; angle", d: "Rollout planning or operating process design may be relevant. \u201cHow are you coordinating the rollout across the new locations?\u201d" }
         ] }
       ],
-      outputsTitle: "What Northstar\u2019s team actually receives",
+      outputsTitle: "What the team actually receives",
       outputsHtml: outputsHtml,
       valueTitle: "Better-informed business development",
       valueGroups: VAL,
@@ -615,32 +621,32 @@
 
   function deckHTML(d) {
     var slides = [coverSlide(d)];
-    var disc = "Proposed solution demonstration — fictional sample data";
+    var disc = "Solution demonstration — illustrative sample data where shown";
     if (d.slug === "career-intelligence") {
-      slides.push(slide("The problem", d.challengeTitle, d.scenarioBody, d.challengeHtml, "Proposed solution demonstration — fictional scenario · no measured performance claims", 1));
-      slides.push(slide("End-to-end workflow", d.workflowTitle, "", d.flowHtml, "Proposed workflow demonstration · fictional sample data · no live integrations", 2));
+      slides.push(slide("The problem", d.challengeTitle, d.scenarioBody, d.challengeHtml, "Proposed solution demonstration — illustrative scenario · no measured performance claims", 1));
+      slides.push(slide("End-to-end workflow", d.workflowTitle, "", d.flowHtml, "Proposed workflow demonstration · no live integrations", 2));
       slides.push(slide("System architecture", d.archTitle, "Sources, agents, orchestration and human review — connectors shown are conceptual, not live integrations.", d.archHtml, "Proposed solution architecture — connectors shown are conceptual, not live integrations", 3));
-      slides.push(slide("Illustrative outputs", d.outputsTitle, "", d.outputsHtml, "All companies, people, contacts, scores and drafts on this page are fictional sample data", 4));
+      slides.push(slide("Illustrative outputs", d.outputsTitle, "", d.outputsHtml, "Companies, people, contacts, scores and drafts on this page are illustrative sample data", 4));
     } else if (d.slug === "recruitment-intelligence") {
-      slides.push(slide("The situation", d.challengeTitle, d.scenarioBody, d.challengeHtml, "Illustrative scenario with a fictional company — no performance claims implied", 1));
+      slides.push(slide("The situation", d.challengeTitle, d.scenarioBody, d.challengeHtml, "Illustrative scenario with a sample company — no performance claims implied", 1));
       slides.push(slide("The proposed workflow", d.workflowTitle, d.workflowSub, d.flowHtml, "Illustrative demonstration — the system organizes, extracts, compares and prepares; recruiters decide who advances", 2));
       slides.push(slide("Inside the proposed system", d.archTitle, "Requirements and profiles flow in; organized assessments, supporting evidence and prepared outreach flow out.", d.archHtml, "Proposed-system view for demonstration — capabilities are representative, not a deployed implementation", 3));
-      slides.push(slide("The shortlist — illustrative", d.outputsTitle, "Fictional role: Senior Director of Operations, Northgate Logistics (illustrative requisition #OPS-1187) — the review package the system prepares for the recruiter.", d.outputsHtml, "All candidates, companies and pipeline data are fictional — representative output for demonstration only", 4));
+      slides.push(slide("The shortlist — illustrative", d.outputsTitle, "Illustrative role: Senior Director of Operations, Northgate Logistics (illustrative requisition #OPS-1187) — the review package the system prepares for the recruiter.", d.outputsHtml, "Candidates, companies and pipeline data are illustrative sample data — representative output for demonstration only", 4));
     } else if (d.slug === "operations-automation") {
       slides.push(slide("The operating problem", d.challengeTitle, "Manual coordination across requests, documents, systems and reporting slows the business down.", d.challengeHtml, "Illustrative demonstration — capabilities described conceptually; no performance claims", 1));
       slides.push(slide("How the system works", d.workflowTitle, "From incoming requests to completed work, with routine actions coordinated automatically and exceptions brought forward for attention.", d.flowHtml, "Illustrative workflow demonstration — process design, not a live deployment", 2));
       slides.push(slide("Under the hood", d.archTitle, "How AI agents, document processing, integrations, task management and reporting fit together.", d.archHtml, "Conceptual reference architecture — illustrative, not a live integration", 3));
-      slides.push(slide("What leadership sees", d.outputsTitle, "One screen for requests, assignments, task status, exceptions and executive reporting.", d.outputsHtml, "Illustrative dashboard — fictional company data for demonstration only; no live system", 4));
+      slides.push(slide("What leadership sees", d.outputsTitle, "One screen for requests, assignments, task status, exceptions and executive reporting.", d.outputsHtml, "Illustrative dashboard — sample data for demonstration only; no live system", 4));
     } else if (d.slug === "owner-identification") {
-      slides.push(slide("The situation", d.challengeTitle, "Staff manually search multiple sources before making calls, sometimes reaching a manager or employee instead of the owner.", d.challengeHtml, "Illustrative solution. All businesses, people, addresses, numbers and source descriptions are fictional.", 1));
-      slides.push(slide("The enriched record", "Build one ownership research record per business", "Enrich the existing list with evidence that connects a potential owner to the correct business and location.", d.recordHtml, "Illustrative solution. All businesses, people, addresses, numbers and source descriptions are fictional.", 2));
-      slides.push(slide("The workflow", d.workflowTitle, "A proposed research and review process turns basic listings into evidence-backed prospect intelligence.", d.flowHtml + note("Clay supports the research and organizes the findings in a shared table.") + '<div class="dk-quote"><p style="font-size:12px;font-style:normal">Example transformation: Spoke &amp; Alder Cycles, Queens, NY — owner unknown \u2192 <b>Maya Ortiz &amp; Ben Wu, co-owners</b> — 2 agreeing sources, high confidence, review before calling.</p></div>', "Illustrative solution. All businesses, people, addresses, numbers and source descriptions are fictional.", 3));
-      slides.push(slide("The directory", d.outputsTitle, "The team can review the evidence, see what is still uncertain and choose the right next step.", d.outputsHtml, "Illustrative solution. All businesses, people, addresses, numbers and source descriptions are fictional.", 4));
+      slides.push(slide("The situation", d.challengeTitle, "Staff manually search multiple sources before making calls, sometimes reaching a manager or employee instead of the owner.", d.challengeHtml, "Illustrative solution. Businesses, people, addresses, numbers and source descriptions shown are illustrative sample data.", 1));
+      slides.push(slide("The enriched record", "Build one ownership research record per business", "Enrich the existing list with evidence that connects a potential owner to the correct business and location.", d.recordHtml, "Illustrative solution. Businesses, people, addresses, numbers and source descriptions shown are illustrative sample data.", 2));
+      slides.push(slide("The workflow", d.workflowTitle, "A proposed research and review process turns basic listings into evidence-backed prospect intelligence.", d.flowHtml + note("Clay supports the research and organizes the findings in a shared table.") + '<div class="dk-quote"><p style="font-size:12px;font-style:normal">Example transformation: Spoke &amp; Alder Cycles, Queens, NY — owner unknown \u2192 <b>Maya Ortiz &amp; Ben Wu, co-owners</b> — 2 agreeing sources, high confidence, review before calling.</p></div>', "Illustrative solution. Businesses, people, addresses, numbers and source descriptions shown are illustrative sample data.", 3));
+      slides.push(slide("The directory", d.outputsTitle, "The team can review the evidence, see what is still uncertain and choose the right next step.", d.outputsHtml, "Illustrative solution. Businesses, people, addresses, numbers and source descriptions shown are illustrative sample data.", 4));
     } else {
-      slides.push(slide("The situation", d.challengeTitle, "The list identifies potential clients, but research still happens one company at a time.", d.challengeHtml, "Fictional case study. All companies, people and data are illustrative.", 1));
-      slides.push(slide("The signals", d.signalsTitle, "For an operations and change consultancy, these developments may offer a reason to talk.", d.signalsHtml, "Fictional case study. All companies, people and data are illustrative.", 2));
-      slides.push(slide("The workflow", d.workflowTitle, "Follow one illustrative account from the prospect list to a brief Northstar can review.", d.flowHtml + note("Clay supports company research and evidence collection. Northstar reviews the evidence before deciding whether to approach an account — if no meaningful change appears, monitor."), "Fictional case study. All companies, people and data are illustrative.", 3));
-      slides.push(slide("What the team receives", d.outputsTitle, "Each brief links dated evidence to a possible implication and a conversation angle.", d.outputsHtml, "Illustrative reports. All names, events, dates and sources are fictional.", 4));
+      slides.push(slide("The situation", d.challengeTitle, "The list identifies potential clients, but research still happens one company at a time.", d.challengeHtml, "Illustrative case study. Companies, people and data shown are illustrative sample records.", 1));
+      slides.push(slide("The signals", d.signalsTitle, "For an operations and change consultancy, these developments may offer a reason to talk.", d.signalsHtml, "Illustrative case study. Companies, people and data shown are illustrative sample records.", 2));
+      slides.push(slide("The workflow", d.workflowTitle, "Follow one illustrative account from the prospect list to a reviewable brief.", d.flowHtml + note("Clay supports company research and evidence collection. The team reviews the evidence before deciding whether to approach an account — if no meaningful change appears, monitor."), "Illustrative case study. Companies, people and data shown are illustrative sample records.", 3));
+      slides.push(slide("What the team receives", d.outputsTitle, "Each brief links dated evidence to a possible implication and a conversation angle.", d.outputsHtml, "Illustrative reports. Names, events, dates and sources shown are illustrative sample data.", 4));
     }
     var valBody = cols(d.valueGroups.map(function (g) {
       return panel(g.h, ul(g.pts));
@@ -709,13 +715,14 @@
             '<span class="dn">' + d.num + '</span>' +
             '<span class="mini-cover" aria-hidden="true"><span class="mc-k">' + (d.coverBrand || 'Solution demonstration') + '</span><span class="mc-t">' + d.shortName + '</span><span class="mc-b"></span></span>' +
             '<div><h3>' + d.shortName + '</h3><p>' + d.rowTagline + '</p></div>' +
-            '<div class="df"><span class="tag est">Proposed solution</span><span class="tag">6-slide presentation</span>' +
+            '<div class="df"><span class="tag est">Solution demonstration</span><span class="tag">6-slide presentation</span>' +
             '<span class="go">' + IC.arrow + '</span></div></a>';
         }).join("");
       } else {
-        inner = '<div class="track-xref">' + t.xref.map(function (x) {
-          return '<a href="' + x.href + '">' + x.label + ' ' + IC.arrow + '</a>';
-        }).join("") + '</div>';
+        inner = '<div style="margin-bottom:14px"><span class="tag ind">Real case studies — actual professional work</span></div>' +
+          '<div class="track-xref">' + t.xref.map(function (x) {
+            return '<a href="' + x.href + '">' + x.label + ' ' + IC.arrow + '</a>';
+          }).join("") + '</div>';
       }
       return '<div class="track-block">' +
         '<div class="track-head" data-rv><span class="tn">' + t.num + '</span>' +
@@ -724,12 +731,12 @@
 
     return '<div class="case-head"><div class="wrap">' +
       '<span class="eyebrow" data-rv>Solution Demonstrations</span>' +
-      '<h1 data-rv style="--d:.08s">Five demonstrations, four disciplines.</h1>' +
-      '<p class="lede" data-rv style="--d:.16s">Proposed solutions to business problems across talent and career intelligence, business automation, and business intelligence — each documented as a complete presentation, built on fictional sample data, and clearly distinguished from the engagement work in the case studies.</p>' +
-      '<div class="tag-row" style="margin-top:24px" data-rv><span class="tag dark sim">Proposed solutions</span><span class="tag dark">Fictional sample data</span><span class="tag dark rec">Not deployed systems</span></div>' +
+      '<h1 data-rv style="--d:.08s">Real work, four disciplines.</h1>' +
+      '<p class="lede" data-rv style="--d:.16s">Section I presents the three real case studies from the engagement record. Sections II–IV are interactive demonstrations of real workflows, frameworks and solutions — designed and built as working systems, and presented here through interactive experiences. Where company names, sample records or figures are used to illustrate a workflow, they are disclosed where they appear.</p>' +
+      '<div class="tag-row" style="margin-top:24px" data-rv><span class="tag dark">Real case studies — Section I</span><span class="tag dark est">Interactive demonstrations — Sections II–IV</span><span class="tag dark rec">Not deployed systems</span></div>' +
       '</div></div>' +
       '<div class="sec"><div class="wrap">' + blocks +
-      '<div class="note" style="margin-top:34px">' + IC.info + '<span>Every demonstration is a proposed solution using fictional sample data — not a client engagement, not a production deployment, and no measured performance results are claimed. Engagement work lives in the <a href="#/work" style="text-decoration:underline">case studies</a>; independent systems in development live in <a href="#/projects" style="text-decoration:underline">technology</a>.</span></div>' +
+      '<div class="note" style="margin-top:34px">' + IC.info + '<span>The case studies in Section I represent actual professional work. The demonstrations in Sections II–IV reconstruct real workflows, frameworks and solutions built by T.N.; illustrative company names and sample records used to show how each workflow operates are disclosed where they appear, and none is presented as a client engagement, deployed system, or measured performance result. Independent systems in development live in <a href="#/projects" style="text-decoration:underline">technology</a>.</span></div>' +
       '</div></div>';
   }
 
@@ -765,7 +772,7 @@
       '<span class="trk" data-rv>' + (trk ? trk.label + ' · ' : '') + 'Demonstration ' + d.num + '</span>' +
       '<h1 data-rv style="--d:.08s">' + d.name + '</h1>' +
       '<p class="lede" data-rv style="--d:.16s">' + d.rowTagline + '</p>' +
-      '<div class="tag-row" data-rv style="--d:.22s"><span class="tag dark sim">Proposed solution demonstration</span><span class="tag dark">Fictional sample data</span><span class="tag dark rec">Not a deployed system</span></div>' +
+      '<div class="tag-row" data-rv style="--d:.22s"><span class="tag dark est">Interactive solution demonstration</span><span class="tag dark">Real workflow · illustrative sample data where shown</span><span class="tag dark rec">Not a client engagement or deployed system</span></div>' +
       '</div></div>' +
 
       splitSection("01 — The scenario", "The business situation",
@@ -788,7 +795,7 @@
       (d.archHtml ? splitSection(signals ? "06" : "05", d.archTitle, outwrap(d.archHtml), !signals) : "") +
 
       splitSection(signals ? "07" : "06", d.outputsTitle, outwrap(d.outputsHtml), !!signals,
-        '<p>Illustrative outputs rendered from fictional sample data, exactly as presented in the original deck.</p>') +
+        '<p>Outputs rendered from the source presentation, with illustrative sample data disclosed where used.</p>') +
 
       callHtml +
 
@@ -797,7 +804,7 @@
       '<div class="sec white"><div class="wrap">' +
       '<div class="split" style="margin-bottom:clamp(24px,4vw,40px)"><div class="rail" data-rv>' +
       '<span class="idx">Presentation</span><h2 class="serif dot">The complete demonstration</h2>' +
-      '<p>The original six-slide presentation, reconstructed for web viewing with all content, examples and disclaimers intact.</p></div>' +
+      '<p>The original six-slide presentation, reconstructed for web viewing with all content, examples and source notes intact.</p></div>' +
       '<div data-rv style="--d:.1s"><div class="deck-tools">' +
       '<a class="btn sm ghost dk-pdf hide" href="#" download>' + IC.dl + 'Download original (PDF)</a>' +
       '<div class="note">' + IC.info + '<span>If the original PDF has been published alongside this portfolio, a download action appears here automatically.</span></div>' +
@@ -828,10 +835,10 @@
     return '<div class="wrap">' +
       '<div class="band-head" data-rv><div>' +
       '<span class="eyebrow" style="color:var(--blue-soft)">Solution demonstrations</span>' +
-      '<h2 class="serif dot" style="margin-top:12px">Five proposed solutions, four disciplines</h2></div>' +
-      '<span class="tag dark sim">Proposed · fictional data</span></div>' +
+      '<h2 class="serif dot" style="margin-top:12px">Five solution demonstrations, four disciplines</h2></div>' +
+      '<span class="tag dark est">Real workflows · illustrative sample data</span></div>' +
       '<div class="demoband-rows">' + rows + '</div>' +
-      '<div class="note">' + IC.info + '<span>Proposed solution demonstrations using fictional sample data — not client engagements or deployed systems. The engagement work lives in the <a href="#/work" style="text-decoration:underline">case studies</a>.</span></div>' +
+      '<div class="note">' + IC.info + '<span>Interactive demonstrations of real workflows and frameworks. Company names and sample records used to illustrate them are disclosed where they appear, and none is presented as a client engagement or deployed system. The real engagement work lives in the <a href="#/work" style="text-decoration:underline">case studies</a>.</span></div>' +
       '<div style="margin-top:28px"><a class="btn blue" href="#/demos">Explore the demonstrations ' + IC.arrow + '</a></div>' +
       '</div>';
   }
