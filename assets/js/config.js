@@ -67,7 +67,7 @@ window.SITE = {
   /* ---------------------------------------------------------------- */
   outcomes: [
     { count: 60,  prefix: "",  suffix: "%+", value: "60%+", label: "Year-over-year sales volume growth", source: "Case Study 02 · Estimated" },
-    { count: 108, prefix: "",  suffix: "%",  value: "108%", label: "Sales target attainment",            source: "Case Study 02 · Estimated" },
+    { count: 112, prefix: "",  suffix: "%",  value: "112%", label: "Sales target attainment",            source: "Case Study 02 · Rounded" },
     { count: 17,  prefix: "−", suffix: "%",  value: "−17%", label: "Direct product development expenditure", source: "Case Study 02 · Estimated" },
     { count: null, value: "4→1", label: "Ordering channels unified into one commerce system", source: "Case Study 01 · Verified scope" }
   ],
@@ -394,7 +394,7 @@ window.SITE = {
       slug: "product-innovation",
       num: "02",
       kicker: "Case Study 02 · Events & Consumer Experiences",
-      stat: { v: "108%", l: "of sales target attained — estimated" },
+      stat: { v: "112%", l: "of sales target attained — rounded" },
       title: "Commercial growth & product strategy",
       lede: "Leading a product division with a mandate to increase sales, sharpen differentiation, expand customer participation and optimize direct product development expenditure — through a tiered portfolio, premium redesign, strategic sourcing and an integrated sales motion.",
       meta: ["Engagement — Product division leadership & growth strategy", "Objective — Sales, differentiation, participation, cost"],
@@ -447,11 +447,11 @@ window.SITE = {
             },
             {
               kind: "track", title: "Sales target vs. actual",
-              sub: "Scale indexed to plan = 100 · attainment ~108%",
+              sub: "Scale indexed to plan = 100 · attainment 112%",
               mark: { left: "83.3%", label: "Plan = 100" },
-              fill: { w: "90%", label: "Actual — ~108%" },
+              fill: { w: "93.3%", label: "Actual — 112%" },
               scale: ["0", "60", "100", "120"],
-              delta: "~108% of sales target attained (est.)"
+              delta: "112% of sales target attained (rounded)"
             },
             {
               kind: "bars", title: "Direct product development expenditure",
