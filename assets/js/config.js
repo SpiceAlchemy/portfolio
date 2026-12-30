@@ -66,8 +66,8 @@ window.SITE = {
 
   /* ---------------------------------------------------------------- */
   outcomes: [
-    { count: 60,  prefix: "",  suffix: "%+", value: "60%+", label: "Year-over-year sales volume growth", source: "Case Study 02 · Estimated" },
-    { count: 112, prefix: "",  suffix: "%",  value: "112%", label: "Sales target attainment",            source: "Case Study 02 · Rounded" },
+    { count: 56,  prefix: "",  suffix: "%", value: "56%", label: "Year-over-year core product sales growth (division)", source: "Case Study 02 · Rounded" },
+    { count: 112, prefix: "",  suffix: "%",  value: "112%", label: "Sales target attainment (division)",            source: "Case Study 02 · Rounded" },
     { count: 17,  prefix: "−", suffix: "%",  value: "−17%", label: "Direct product development expenditure", source: "Case Study 02 · Estimated" },
     { count: null, value: "4→1", label: "Ordering channels unified into one commerce system", source: "Case Study 01 · Verified scope" }
   ],
@@ -396,19 +396,19 @@ window.SITE = {
       kicker: "Case Study 02 · Events & Consumer Experiences",
       stat: { v: "112%", l: "of sales target attained — rounded" },
       title: "Commercial growth & product strategy",
-      lede: "Leading a product division with a mandate to increase sales, sharpen differentiation, expand customer participation and optimize direct product development expenditure — through a tiered portfolio, premium redesign, strategic sourcing and an integrated sales motion.",
+      lede: "Leading a four-person internal seasonal product division, I turned a successful debut collection into a stronger growth opportunity: a more ambitious sales goal, customer-led product design, accessible add-ons, a coordinated marketing strategy and vendor optimization.",
       meta: ["Engagement — Product division leadership & growth strategy", "Objective — Sales, differentiation, participation, cost"],
-      tags: [{ t: "Estimated outcomes", cls: "est" }, { t: "Percentage-based only", cls: "rec" }],
+      tags: [{ t: "Reported and estimated outcomes", cls: "est" }, { t: "Percentage-based only", cls: "rec" }],
       print: true,
       printTitle: "Case Study Summary 02",
       printMeta: "Percentage-based comparisons · Estimated outcomes",
       sections: [
         {
-          k: "prose", idx: "01 — Executive summary", title: "A product division aimed at growth",
-          lede: "A single core product line, a plan inherited rather than challenged, and a mandate to grow sales, differentiate the offer, widen participation and spend less doing it.",
+          k: "prose", idx: "01 — Executive summary", title: "From a successful launch to a growth strategy",
+          lede: "The first seasonal collection exceeded its initial goal, with additional interest once customers saw the product. We set out to build on that demand without assuming it would repeat automatically.",
           body: [
-            "The division was operating below its potential for structural reasons: one product at one position, a supply chain that treated every input as a fixed cost, and a sales process that depended on whoever was on the floor.",
-            "The response was a full commercial system rather than a marketing campaign — demand analysis to set a harder target, a tiered portfolio to widen the addressable customer, premium redesign to defend the core, strategic sourcing to fund the margin, and a scripted sales motion to convert it."
+            "I challenged my three colleagues to aim higher in the second season and built the sales and marketing plans. I focused on the parent making the purchase and the child using the product, iterating prototypes to create an offer they would both value.",
+            "Two accessible add-ons made participation easier for families while retaining the existing higher-priced options. Demand for the new items accelerated so quickly that I capped their availability to encourage sell-through across the wider product mix. We were the first division to sell out our seasonal collection and had further interest we could not fulfill."
           ]
         },
         {
@@ -416,20 +416,20 @@ window.SITE = {
           groups: [
             { gk: "Insight & ambition", h: "Ground the target in demand", items: [
               "Analyzed historical sales and customer demand patterns.",
-              "Established more ambitious sales targets — a 50% increase in planned sales volume."
+              "Set a second-season target approximately 40% above the previous season’s actual core product sales, after challenging the team to aim higher."
             ] },
             { gk: "Portfolio", h: "Design a tiered offering", items: [
-              "Developed a tiered product offering aligned with different customer preferences and price points.",
-              "Introduced two complementary product offerings alongside the core line.",
-              "Enhanced core product quality and differentiation through premium materials and design."
+              "Developed a seasonal product collection and complementary offerings aligned with buyer needs, end-user preferences and affordability.",
+              "Introduced two affordable add-ons, available only with purchase of the core product, alongside existing higher-priced options.",
+              "Iterated the core product prototypes and design around the purchasing parent and the child's preferences."
             ] },
             { gk: "Economics", h: "Optimize the cost base", items: [
-              "Optimized strategic sourcing and wholesale procurement.",
+              "Introduced a new vendor, compared competitive pricing and negotiated contracts to lower overhead.",
               "Leveraged selective in-house production and existing resources."
             ] },
             { gk: "Execution", h: "Build the sales motion", items: [
               "Developed integrated marketing, customer education and sales strategies.",
-              "Assigned responsibilities based on team members' strengths.",
+              "Led a four-person division team, aligned responsibilities and managed inventory availability as demand accelerated.",
               "Established reusable sales scripts and customer engagement processes."
             ] }
           ]
@@ -439,11 +439,11 @@ window.SITE = {
           lede: "Indexed, percentage-based comparisons only — no absolute prototype expenditures or confidential supplier pricing are disclosed.",
           charts: [
             {
-              kind: "bars", title: "Year-over-year sales volume",
-              sub: "Indexed — Year 01 = 100 · reconstructed from estimated data",
-              bars: [{ v: "index 100", h: 62 }, { v: "index 160+", h: 100, cls: "blue" }],
+              kind: "bars", title: "Year-over-year core product sales volume",
+              sub: "Indexed — prior season = 100 · comparable core product units; add-ons excluded",
+              bars: [{ v: "index 100", h: 64 }, { v: "index 156", h: 100, cls: "blue" }],
               labels: ["Year 01 — actual", "Year 02 — actual"],
-              delta: "+60%+ year-over-year sales volume growth (est.)"
+              delta: "Approximately 56% year-over-year core product sales volume growth"
             },
             {
               kind: "track", title: "Sales target vs. actual",
@@ -472,23 +472,23 @@ window.SITE = {
             }
           ],
           milestones: [
-            { v: "+50%", d: "increase in planned sales volume — the ambition set before execution began." },
-            { v: "−1 mo", d: "complete sell-through achieved one month ahead of schedule." },
-            { v: "2 / 2", d: "both newly introduced complementary offerings sold out early." }
+            { v: "+40%", d: "higher second-season sales target relative to the prior season's actual core product sales." },
+            { v: "1st", d: "First internal division to sell out its collection that season; further demand was constrained by stock availability." },
+            { v: "2 / 2", d: "both new entry-price add-ons sold out first; availability was capped to support the wider product mix." }
           ],
-          note: { tone: "warn", text: "Historical outcomes are presented as estimated percentages. Absolute expenditures and supplier pricing remain confidential." }
+          note: { tone: "warn", text: "Growth, target uplift and attainment are rounded, user-reported division-level core product unit metrics; cost figures remain historical estimates. No revenue or margin growth is claimed. Absolute unit counts, expenditures and supplier pricing remain confidential." }
         },
         {
           k: "diagram", idx: "04 — Portfolio", build: "tier",
           title: "Product expansion strategy",
-          lede: "One core line, rethought into a three-tier portfolio.",
+          lede: "A core seasonal collection, two new accessible add-ons and existing higher-priced options. Add-ons required the core purchase.",
           data: {
-            title: "Tiered portfolio aligned to preferences & price points",
+            title: "Portfolio aligned to preferences & price points",
             sub: "Illustrative positioning — not to scale",
             rows: [
-              { tl: "PREMIUM<br>TIER", t: "Complementary offering B", chip: "New — sold out early", cls: "new" },
+              { tl: "PREMIUM<br>ADD-ONS", t: "Existing higher-priced add-ons", chip: "Existing options", cls: "core" },
               { tl: "CORE<br>TIER", t: "Core product — premium materials & design", chip: "Enhanced", cls: "core" },
-              { tl: "ACCESSIBLE<br>TIER", t: "Complementary offering A", chip: "New — sold out early", cls: "new" }
+              { tl: "ACCESSIBLE<br>ADD-ONS", t: "Two new entry-price add-ons", chip: "Sold out first", cls: "new" }
             ]
           }
         },
@@ -501,11 +501,11 @@ window.SITE = {
             sub: "From demand analysis to a repeatable commercial motion",
             items: [
               { t: "Insight", d: "Historical sales & customer demand analysis." },
-              { t: "Ambition", d: "More ambitious targets — +50% planned volume." },
-              { t: "Offer", d: "Tiered portfolio · premium redesign · two new offerings." },
-              { t: "Economics", d: "Strategic sourcing · wholesale procurement · selective in-house production." },
+              { t: "Ambition", d: "A stretch target approximately 40% above prior-season actual core product volume." },
+              { t: "Offer", d: "Iterative core product design · two accessible add-ons · existing higher-priced options." },
+              { t: "Economics", d: "New vendor · competitive sourcing · contract negotiation." },
               { t: "Execution", d: "Integrated marketing, education, scripts & role alignment." },
-              { t: "Results", d: "Growth, attainment & early sell-through — feeding the next cycle." }
+              { t: "Results", d: "Core-unit growth, target attainment, first collection to sell out and inventory-constrained demand." }
             ]
           }
         },
